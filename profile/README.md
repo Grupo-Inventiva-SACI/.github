@@ -1,4 +1,7 @@
-# Grupo Inventiva S.A.C.I.
+<p align="center">
+  <img src="https://github.com/Grupo-Inventiva-SACI/logos/blob/main/org/inventiva-oracle-banner_whitebg.png" alt="Grupo Inventiva SACI">
+</p>
+
 
 Somos una empresa de desarrollo de software especializada en soluciones ERP, integración de sistemas y tecnologías Oracle.
 
@@ -71,5 +74,7 @@ Somos Oracle Partner y trabajamos con soluciones basadas en tecnologías Oracle 
 ## Contacto
 
 Sitio web: https://www.inventiva.net | https://inventiva.com.py
+
 LinkedIn: https://www.linkedin.com/company/inventivapy  
+
 Ubicación: Asunción, Paraguay
